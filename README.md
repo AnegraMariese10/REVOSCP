@@ -7,6 +7,13 @@ for collaborative perception in connected autonomous
 vehicles over heterogeneous 4G/LTE and 5G/NR vehicular
 networks.
 
+## Architecture Overview
+
+<p align="center">
+  <img src="revos-cp-overview.png" width="100%"
+       alt="REVOS-CP Architecture">
+</p>
+
 ## Repository Status
 
 This repository is currently under preparation.
