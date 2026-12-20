@@ -16,4 +16,7 @@ networks.
 
 ## Repository Status
 
-This repository is currently under preparation.
+This repository is currently under preparation. The source code,
+simulation configurations, experimental datasets, and statistical
+analysis scripts will be made available to support reproducibility
+and open science. repository is currently under preparation.
